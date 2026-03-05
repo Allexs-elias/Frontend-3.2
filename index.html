@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Actividad Clases JavaScript</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>3.2 Implementacion: Herencia y Sobrecarga de Metodos </h1>
+
+    <!-- INVESTIGACIÓN TEORICA -->
+    <section class="investigacion">
+        <h2>Investigación Teórica</h2>
+        <p>
+            Una clase en JavaScript es una plantilla que permite crear objetos con propiedades y métodos.
+            Fue introducida oficialmente en ECMAScript 6 y facilita la programación orientada a objetos.
+            La herencia se implementa mediante la palabra clave <strong>extends</strong>, permitiendo que una clase hija
+            herede atributos y métodos de una clase padre.
+            La sobrescritura de métodos ocurre cuando una clase hija redefine un método heredado para modificar su comportamiento.
+            Esto permite especializar funcionalidades sin modificar la clase original.
+            El método <strong>super()</strong> se utiliza dentro del constructor de la clase hija para llamar al constructor
+            de la clase padre y acceder a sus propiedades.
+            Gracias a la herencia, el código es más reutilizable y organizado.
+            Estas características permiten estructurar mejor aplicaciones más grandes.
+        </p>
+
+        <p><strong>Fuentes:</strong></p>
+        <ul>
+            <li>MDN Web Docs. (2023). Clases en JavaScript. https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Classes</li>
+            <li>ECMAScript 6 Specification. https://www.ecma-international.org/publications-and-standards/standards/ecma-262/</li>
+        </ul>
+    </section>
+
+    <!-- RESULTADO -->
+    <section class="resultado">
+        <h2>Resultado</h2>
+        <button onclick="mostrarProducto()">Mostrar Producto</button>
+        <div id="resultado" class="tarjeta"></div>
+    </section>
+
+    <script src="clases.js"></script>
+</body>
+</html>
